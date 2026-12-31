@@ -1,4 +1,4 @@
-# Paper Sense · Product specification 0.9.0
+# Paper Sense · Product Specification
 
 ## Purpose
 
@@ -52,7 +52,7 @@ Two inputs together supply claims, evidence subsets, public reasons, argument st
 Measure first user message to final answer, tool calls and retry counts. Record the delivery format, host, model and access. Three to five minutes is a provisional goal. A speed improvement fails editorial acceptance if it loses the decisive comparison, the strongest qualification, independent context or the reason for the coverage decision.
 
 
-## 0.9.0 claim-centred workflow
+## Claim-centred workflow
 
 Use references/input.md for research and references/composition.md for writing. Preserve all 27 tasks, including independent context and reporting research. Source IDs, evidence IDs and claim IDs are stable local handles chosen by the writer. The compiler assigns location IDs, calculates exact code-point offsets, builds reverse indexes and renders external citations. Mark distinct propositions separately when evidence differs. A title must be mapped before publication. Editorial recommendations and investigative questions must remain distinguishable from factual claims.
 
