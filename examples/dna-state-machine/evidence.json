@@ -1,0 +1,2856 @@
+{
+  "schema_version": 3,
+  "language": "en",
+  "generator": "paper-sense/0.9.0",
+  "paper": {
+    "source": "P",
+    "title": "A temporally resolved DNA framework state machine in living cells",
+    "version": "Nature Machine Intelligence 5, 980–990 (2023), version of record; received 24 November 2022, accepted 17 July 2023, published online 14 August 2023; Supplementary Information (27 pp.) and two source-data files inspected",
+    "status": "No correction, expression of concern or retraction found on the publisher page or in the Crossref record (checked 30 December 2026); no competing interests declared; funded by Chinese public programmes"
+  },
+  "context": {
+    "search": "Searched 30 December 2026 via web search, OpenAlex, Crossref and Europe PMC, plus publisher and institutional pages. Inspected in full: the version-of-record PDF, its Supplementary Information and two source-data files (MOESM3, MOESM4). Read as abstract or full text: 16 external works. The 54 citing records in OpenAlex were screened by title. Queries covered temporal-order DNA state machines, intracellular strand-displacement circuits, logic-gated CRISPR carriers and AS1411/nucleolin. Two reviews were paywalled and read as abstracts only; no independent replication of the in-cell experiments was found.",
+    "cutoff": "Prior state assessed at the 14 August 2023 publication date; later literature searched to 30 December 2026 (OpenAlex: 54 citing works, 28 of them dated 2026, 12 in 2025, 13 in 2024, 1 in 2023).",
+    "findings": "At publication the closest DNA precedent was a two-input, five-state DNA finite-state machine that sensed input order on DNA origami, but only in test tubes (Liu2022). DNA strand-exchange logic gates had run in mammalian cells (Groves2016), and DNA nanorobots with AND-gate aptamer locks delivered payloads in culture (Douglas2012). State machines that record event order in living cells existed only as genetically encoded recombinase registers in bacteria (Roquet2016). Sequential aptamer locks had been used at the cell membrane to gate siRNA delivery (Ren2016). Later work includes the same group's scalable intracellular circuits (Sun2025) and independent logic-gated CRISPR carriers tested in mice (Pan2024); a 2025 review notes that most DNA nanotechnology still operates in vitro (Jung2025). No citing title indicates an independent replication of the in-cell state machine.",
+    "significance": "Counterfactual: without this study the field would still lack a demonstration that a DNA nanostructure can hold several reversible structural states inside a mammalian cell and use them to gate CRISPR delivery. Contribution: new capability (enabling), plus a shift from combinational to history-dependent logic for DNA devices in cells, at the stage of a cultured-cell proof of concept. Closest prior position: temporal-order DNA state machines only in test tubes; in-cell DNA computing only as combinational gates. Boundary: order sensitivity inside cells, normal-cell selectivity and any in vivo effect remain undemonstrated.",
+    "reporting_search": "Two E2f directions were investigated on 30 December 2026: (1) independent logic-gated CRISPR carriers, read in full text (Pan2024: acid-AND-hypoxia gate, about 32% EGFP loss in cells, about 25% EGFP-negative cells in mouse tumours); (2) the contested AS1411–nucleolin targeting literature (ReyesReyes2010; Carvalho2019). A third candidate, genetically encoded event-order recorders (Roquet2016), was dropped as thematic because the paper already cites it and it opens no new reporting trail. Institutional news coverage (SJTU2023) was read for framing only. Both selected leads rest on independent sources with direct links.",
+    "reporting": [
+      {
+        "question": "Could a gene-editing treatment switch on only when conditions are right?",
+        "discovery": "Independent teams have built CRISPR carriers gated by two tumour cues at once: one degrades only in acid plus hypoxia and was reported to produce about 32% EGFP loss in cultured cells and about 25% EGFP-negative cells in mouse tumours.",
+        "connection": "Such gates test coincidence; the framework here asks whether adding the order of cues buys extra control.",
+        "insight": "Reporting on these designs would show readers where smart delivery stands today and why sequence is the next, untested step.",
+        "sources": [
+          "Pan2024"
+        ]
+      },
+      {
+        "question": "Is the device's cancer-recognition molecule really cancer-specific?",
+        "discovery": "AS1411 was reported to enter cancer cells by macropinocytosis and to need nucleolin only for the later, self-amplified phase of uptake, results its authors called inconsistent with the receptor model; its Phase 2b trial was terminated for rapid clearance and low potency, and its cytotoxic mechanism is still debated.",
+        "connection": "The framework uses two AS1411 locks to open on nucleolin at the membrane of MCF-7 cells, yet the paper does not test delivery or editing in normal cells.",
+        "insight": "Checking how selective that recognition step really is would show readers how much of tumour-targeted nanomedicine rests on a contested interaction.",
+        "sources": [
+          "ReyesReyes2010",
+          "Carvalho2019"
+        ]
+      }
+    ],
+    "sources": [
+      "SuppInfo",
+      "SourceData",
+      "Liu2022",
+      "Roquet2016",
+      "Groves2016",
+      "Douglas2012",
+      "Ren2016",
+      "Sun2025",
+      "Jung2025",
+      "Pan2024",
+      "ReyesReyes2010",
+      "Carvalho2019",
+      "SJTU2023",
+      "FanLab",
+      "LiLab",
+      "OpenAlex",
+      "Crossref",
+      "NatureMetrics",
+      "GitHub"
+    ]
+  },
+  "sources": [
+    {
+      "id": "P",
+      "title": "A temporally resolved DNA framework state machine in living cells (Zhao, Cao, Wang, Li, Lin et al., Nature Machine Intelligence 5, 980–990, 2023; DOI 10.1038/s42256-023-00707-4)",
+      "location": "https://www.nature.com/articles/s42256-023-00707-4",
+      "access": "full-text",
+      "role": "Focal article, version of record; all claims about the device, the cell experiments and the editing data",
+      "relationship": "primary record"
+    },
+    {
+      "id": "SuppInfo",
+      "title": "Supplementary Information for 'A temporally resolved DNA framework state machine in living cells' (27 pp., Supplementary Figs 1–18, Tables 1–2)",
+      "location": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42256-023-00707-4/MediaObjects/42256_2023_707_MOESM1_ESM.pdf",
+      "access": "full-text",
+      "role": "Controls and methods: opening efficiency, gels, nucleolin blot in MCF-10A versus MCF-7, reversed-order cleavage assay, T7E1 replicates",
+      "relationship": "primary record"
+    },
+    {
+      "id": "SourceData",
+      "title": "Source data files for Fig. 1c and Supplementary Figs 2, 5 and 6 (MOESM3, MOESM4)",
+      "location": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42256-023-00707-4/MediaObjects/42256_2023_707_MOESM3_ESM.xlsx",
+      "access": "full-text",
+      "role": "Numeric values behind the opening-efficiency, simulated-distance, reversibility and AFM line-profile figures",
+      "relationship": "primary record"
+    },
+    {
+      "id": "Liu2022",
+      "title": "A localized DNA finite-state machine with temporal resolution (Liu, Hong, Liu et al., Science Advances 8, eabm9530, 2022; DOI 10.1126/sciadv.abm9530)",
+      "location": "https://www.science.org/doi/10.1126/sciadv.abm9530",
+      "access": "abstract",
+      "role": "Closest precedent: a two-input, five-state DNA finite-state machine that senses input order on DNA origami, in vitro",
+      "relationship": "independent research"
+    },
+    {
+      "id": "Roquet2016",
+      "title": "Synthetic recombinase-based state machines in living cells (Roquet, Soleimany, Ferris et al., Science 353, aad8559, 2016; DOI 10.1126/science.aad8559)",
+      "location": "https://www.science.org/doi/10.1126/science.aad8559",
+      "access": "abstract",
+      "role": "Precedent for state machines inside living cells: genetically encoded recombinase registers that record input order in E. coli",
+      "relationship": "independent research"
+    },
+    {
+      "id": "Groves2016",
+      "title": "Computing in mammalian cells with nucleic acid strand exchange (Groves, Chen, Zurla et al., Nature Nanotechnology 11, 287–294, 2016; DOI 10.1038/nnano.2015.278)",
+      "location": "https://www.nature.com/articles/nnano.2015.278",
+      "access": "abstract",
+      "role": "Precedent for DNA strand-exchange logic inside mammalian cells: AND/OR gates and siRNA activation, without persistent state",
+      "relationship": "independent research"
+    },
+    {
+      "id": "Douglas2012",
+      "title": "A logic-gated nanorobot for targeted transport of molecular payloads (Douglas, Bachelet, Church, Science 335, 831–834, 2012; DOI 10.1126/science.1214081)",
+      "location": "https://www.science.org/doi/10.1126/science.1214081",
+      "access": "abstract",
+      "role": "Precedent for aptamer-encoded AND-gate DNA nanorobots delivering payloads to cultured cells; also the paper's cited kinetic comparator",
+      "relationship": "independent research"
+    },
+    {
+      "id": "Ren2016",
+      "title": "A DNA dual lock-and-key strategy for cell-subtype-specific siRNA delivery (Ren, Liu, Wu et al., Nature Communications 7, 13580, 2016; DOI 10.1038/ncomms13580)",
+      "location": "https://www.nature.com/articles/ncomms13580",
+      "access": "abstract",
+      "role": "Precedent for sequentially unlocked aptamer locks at the cell membrane gating siRNA delivery",
+      "relationship": "independent research"
+    },
+    {
+      "id": "Sun2025",
+      "title": "Implementing complex nucleic acid circuits in living cells (Sun, Xiong, Lai et al., Science Advances 11, eadv6512, 2025; DOI 10.1126/sciadv.adv6512)",
+      "location": "https://www.science.org/doi/10.1126/sciadv.adv6512",
+      "access": "abstract",
+      "role": "Same-group follow-up: allosteric strand-exchange circuits in mammalian cells scaling to eight-input logic, including CRISPR–Cas9 gating",
+      "relationship": "related research"
+    },
+    {
+      "id": "Jung2025",
+      "title": "From the Test Tube to the Cell: A Homecoming for DNA Computing Circuits? (Jung, Collinson, Hawes, Fellermann, Intelligent Computing 4, 0112, 2025; DOI 10.34133/icomputing.0112)",
+      "location": "https://spj.science.org/doi/10.34133/icomputing.0112",
+      "access": "full-text",
+      "role": "Independent review of intracellular strand-displacement computing and its delivery, stability and interference challenges",
+      "relationship": "independent context"
+    },
+    {
+      "id": "Pan2024",
+      "title": "Logic-gated tumor-microenvironment nanoamplifier enables targeted delivery of CRISPR/Cas9 for multimodal cancer therapy (Pan, Luan, Zeng et al., Acta Pharmaceutica Sinica B, 2024; DOI 10.1016/j.apsb.2023.09.016)",
+      "location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10840398/",
+      "access": "full-text",
+      "role": "Independent logic-gated CRISPR carrier: acid AND hypoxia gate, about 32% EGFP loss in cells and about 25% EGFP-negative cells in mouse tumours",
+      "relationship": "independent research"
+    },
+    {
+      "id": "ReyesReyes2010",
+      "title": "A new paradigm for aptamer therapeutic AS1411 action: uptake by macropinocytosis and its stimulation by a nucleolin-dependent mechanism (Reyes-Reyes, Teng, Bates, Cancer Research 70, 8617–8629, 2010; DOI 10.1158/0008-5472.CAN-10-0920)",
+      "location": "https://pubmed.ncbi.nlm.nih.gov/20861190/",
+      "access": "abstract",
+      "role": "Independent challenge to the receptor model of AS1411: initial uptake did not require nucleolin",
+      "relationship": "independent research"
+    },
+    {
+      "id": "Carvalho2019",
+      "title": "Aptamer-based targeted delivery of a G-quadruplex ligand in cervical cancer cells (Carvalho, Paiva, Cabral Campello et al., Scientific Reports 9, 7945, 2019; DOI 10.1038/s41598-019-44388-9)",
+      "location": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6538641/",
+      "access": "full-text",
+      "role": "Status of AS1411: Phase 2b trials terminated for rapid clearance and low potency; cytotoxic mechanism still debated",
+      "relationship": "independent context"
+    },
+    {
+      "id": "SJTU2023",
+      "title": "框架核酸状态机在活细胞中实现CRISPR系统分级输运 (Shanghai Jiao Tong University DNA Storage Center news item, 16 August 2023)",
+      "location": "https://dnastorage.sjtu.edu.cn/info/1042/1291.htm",
+      "access": "full-text",
+      "role": "Institutional news release showing how the work was framed publicly in Chinese",
+      "relationship": "institutional account"
+    },
+    {
+      "id": "FanLab",
+      "title": "Chunhai Fan, faculty profile, School of Chemistry and Chemical Engineering, Shanghai Jiao Tong University",
+      "location": "https://scce.sjtu.edu.cn/en/Faculty_Directory/194.html",
+      "access": "full-text",
+      "role": "Team expertise and continuity: DNA nanotechnology, DNA computing and storage, earlier DNA framework and nanomachine papers",
+      "relationship": "institutional account"
+    },
+    {
+      "id": "LiLab",
+      "title": "Jiang Li, research profile, Institute of Materials Biology, Shanghai University",
+      "location": "https://mbio.shu.edu.cn/EN_Version/Jiang_Li_.htm",
+      "access": "full-text",
+      "role": "Corresponding author's affiliation history (SINAP 2009–2018, SARI 2018–2023, Shanghai University since June 2023) and research focus",
+      "relationship": "institutional account"
+    },
+    {
+      "id": "OpenAlex",
+      "title": "OpenAlex record and citing works for DOI 10.1038/s42256-023-00707-4",
+      "location": "https://api.openalex.org/works/doi:10.1038/s42256-023-00707-4",
+      "access": "metadata",
+      "role": "Citation counts and the titles of 54 citing works, screened on 30 December 2026",
+      "relationship": "independent context"
+    },
+    {
+      "id": "Crossref",
+      "title": "Crossref record for DOI 10.1038/s42256-023-00707-4 (relation field, cited-by count, licence, received/accepted dates)",
+      "location": "https://api.crossref.org/works/10.1038/s42256-023-00707-4",
+      "access": "metadata",
+      "role": "Bibliographic verification; no correction, retraction or update relation registered",
+      "relationship": "independent context"
+    },
+    {
+      "id": "NatureMetrics",
+      "title": "Article metrics page for the paper (Altmetric score, news and blog mentions)",
+      "location": "https://www.nature.com/articles/s42256-023-00707-4/metrics",
+      "access": "metadata",
+      "role": "Attention data only: Altmetric 26, two news outlets, 13 tweeters; not used to judge scientific maturity",
+      "relationship": "primary record"
+    },
+    {
+      "id": "GitHub",
+      "title": "HalseyWang/DNA-framework-state-machine (code and oxDNA/GROMACS simulation files; Zenodo DOI 10.5281/zenodo.8144751)",
+      "location": "https://github.com/HalseyWang/DNA-framework-state-machine",
+      "access": "full-text",
+      "role": "Code availability: sequence design and coarse-grained and all-atom simulation inputs",
+      "relationship": "primary record"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "source": "P",
+      "locator": "Results 'Construction and characterization of DFSM', Fig. 1; Supplementary Figs 1–3 and Table 1; source data for Fig. 1c",
+      "basis": "inspected",
+      "finding": "The device is a six-helix bundle about 22 nm long and 7.5 nm wide built from two three-helix half-tubes fastened by four duplex locks with toeholds. Keys 1+2 or 3+4 open one long side (S2/S3), keys 1+3 or 2+4 open one end (S4/S5), all four keys separate the halves (S6). AFM and gel bands match the designs; reported full-opening efficiency about 91.1% (n = 3).",
+      "scope": "Synthesis buffer, room temperature; structural characterisation only."
+    },
+    {
+      "id": "E2",
+      "source": "P",
+      "locator": "Results 'State switching of DFSM in vitro', Fig. 2; Supplementary Figs 4–5",
+      "basis": "inspected",
+      "finding": "Three fluorophore–quencher pairs at locks 1, 2 and 4 give six three-colour patterns separable at 95% confidence (n = 9 independent repeats); oxDNA-predicted distances follow the same pattern.",
+      "scope": "Buffer, 300 nM device; fluorescence spectroscopy."
+    },
+    {
+      "id": "E3",
+      "source": "P",
+      "locator": "Results 'State switching of DFSM in vitro', Fig. 3; Supplementary Fig. 6; source data for Fig. S6",
+      "basis": "inspected",
+      "finding": "Sequential key inputs trace S1–S2–S6, S1–S3–S6, S1–S4–S6 or S1–S5–S6 depending on order, while all four keys together give S1–S6 directly; the S1–S4 switch reaches equilibrium in under 10 min; relocking strands return S4 to S1 and a second key pair then opens S5 (S1–S4–S1–S5); n = 3.",
+      "scope": "Test tube, 300 nM device, 4:1 key-to-device ratio, 25 °C."
+    },
+    {
+      "id": "E4",
+      "source": "P",
+      "locator": "Results 'State switching of DFSM on the cell membrane', Fig. 4; Supplementary Figs 8–9",
+      "basis": "inspected",
+      "finding": "Two AS1411 aptamer locks open on nucleolin; the Cy3/Cy5 FRET D/A ratio on MCF-7 cells rises and plateaus after about 1 h, while a control device without nucleolin locks changes little over 4 h (n = 20 puncta); an immunoblot shows nucleolin in MCF-7 and almost none in MCF-10A.",
+      "scope": "MCF-7 cells; confocal FRET measured on fluorescent puncta."
+    },
+    {
+      "id": "E5",
+      "source": "P",
+      "locator": "Results 'State switching of DFSM in living cells', Fig. 5; Supplementary Figs 10–12",
+      "basis": "inspected",
+      "finding": "The rigid framework enters MCF-7 cells more than single-stranded DNA, with S2 highest among S1/S2/S4/S6; nucleolin-responsive locks raise uptake, ATP-responsive locks do not. About 44% of intracellular puncta colocalise with separately added key (repeats: 53.16% and 48.69%). Mean D/A stays about 6.8 without key after 8 h versus about 18.8 with key; an ATP-responsive device reaches about 16.1 versus 7.5 for its control (n = 20 puncta; one-sided t-test P < 0.0001).",
+      "scope": "MCF-7 cells; ratiometric FRET; one two-lock opening event per experiment."
+    },
+    {
+      "id": "E6",
+      "source": "P",
+      "locator": "Results 'Targeting chromatin loci in living cells', Fig. 6a–c; Supplementary Figs 13–17",
+      "basis": "inspected",
+      "finding": "A 20-nt overhang on one subunit loads sgRNA. In a Cas9 plasmid-cleavage assay, nucleolin then key cut about 68% of circular plasmid, whereas key first (removed on avidin beads before nucleolin) left cleavage suppressed. In cells the key produced condensed nuclear dCas9–EGFP spots and no key left a diffuse signal; a pre-assembled complex gave higher DFSM–sgRNA colocalisation than a simple mixture (n = 8 cells).",
+      "scope": "Test-tube cleavage assay and MCF-7 cells expressing dCas9–EGFP; the reversed-order test exists only in the test tube."
+    },
+    {
+      "id": "E7",
+      "source": "P",
+      "locator": "Results and Fig. 6d–f; Extended Data Fig. 2; Supplementary Fig. 18",
+      "basis": "inspected",
+      "finding": "In EGFP-integrated MCF-7 cells the EGFP-negative gate held 3.1% (untreated), 8.6% (DFSM–sgRNA) and 19.5% (DFSM–sgRNA plus key) of cells, while the text describes EGFP-positive cells as reduced by ~20%; T7E1 mismatch products appear in the key group (n = 2 independent repeats); flow cytometry n = 3.",
+      "scope": "One cell line and one EGFP-targeting guide; no off-target, viability or normal-cell editing data reported."
+    },
+    {
+      "id": "E8",
+      "source": "P",
+      "locator": "Methods ('Cellular telomere localization assay', 'FRET analysis in cells'); Supplementary Fig. 9; Acknowledgements; Competing interests; Data and code availability",
+      "basis": "inspected",
+      "finding": "100 nM device is given for 4 h, then phosphorothioate ssDNA key for 4 h; MCF-10A is used only for a nucleolin blot; the work was funded by the NSFC, the National Key R&D Programme and the New Cornerstone Investigator Program, with no competing interests declared; source data and code are provided.",
+      "scope": "Methods and declarations as published."
+    },
+    {
+      "id": "E9",
+      "source": "Liu2022",
+      "locator": "Abstract",
+      "basis": "external",
+      "finding": "A two-input, five-state DNA finite-state machine senses the order of microRNA inputs on a DNA origami scaffold in vitro.",
+      "scope": "Test tube; no living cells."
+    },
+    {
+      "id": "E10",
+      "source": "Roquet2016",
+      "locator": "Abstract",
+      "basis": "external",
+      "finding": "Recombinase-based state machines in E. coli record the order of two or three chemical inputs (five and 16 states).",
+      "scope": "Bacteria; genetically encoded, DNA-editing registers."
+    },
+    {
+      "id": "E11",
+      "source": "Groves2016",
+      "locator": "Abstract",
+      "basis": "external",
+      "finding": "Four-way strand-exchange AND and OR logic gates operate in mammalian cells and can activate siRNA; no persistent multi-state memory is reported.",
+      "scope": "Cultured mammalian cells."
+    },
+    {
+      "id": "E12",
+      "source": "Douglas2012",
+      "locator": "Abstract",
+      "basis": "external",
+      "finding": "A DNA origami barrel with aptamer-encoded AND-gate locks delivers antibody payloads to cells in culture.",
+      "scope": "Cell culture; combinational gating."
+    },
+    {
+      "id": "E13",
+      "source": "Pan2024",
+      "locator": "Results 3.2 and Fig. 3",
+      "basis": "external",
+      "finding": "An acid-AND-hypoxia logic-gated CRISPR nanocarrier gave about 32% EGFP loss in acid-plus-hypoxia EGFP-MCF-7 cells and about 25% EGFP-negative cells in tumours of treated mice.",
+      "scope": "Cell line and mouse xenograft; different carrier chemistry."
+    },
+    {
+      "id": "E14",
+      "source": "ReyesReyes2010",
+      "locator": "Abstract",
+      "basis": "external",
+      "finding": "AS1411 entered cancer cells by macropinocytosis; nucleolin was not required for initial uptake but was needed for induced macropinocytosis at later times; the authors call these results inconsistent with the earlier receptor model.",
+      "scope": "Cell lines including DU145 and Hs27."
+    },
+    {
+      "id": "E15",
+      "source": "Carvalho2019",
+      "locator": "Introduction",
+      "basis": "external",
+      "finding": "AS1411 reached Phase 2b trials in acute myeloid leukaemia and renal cell carcinoma; the trial was terminated for rapid clearance and low potency, and the cytotoxic mechanism remains debated, with nucleolin-dependent and independent effects described.",
+      "scope": "Review of published clinical and mechanistic literature."
+    },
+    {
+      "id": "E16",
+      "source": "Jung2025",
+      "locator": "Abstract and Introduction",
+      "basis": "external",
+      "finding": "Review: the majority of DNA nanotechnology still operates in vitro; intracellular strand displacement faces delivery, stability and interference challenges.",
+      "scope": "Independent review, 2025."
+    },
+    {
+      "id": "E17",
+      "source": "Sun2025",
+      "locator": "Abstract",
+      "basis": "external",
+      "finding": "Allosteric strand-exchange circuits scale to eight-input logic in mammalian cells and can gate CRISPR–Cas9 activity; the author list shares Fei Wang and Chunhai Fan with the focal paper.",
+      "scope": "Same-group follow-up; abstract only."
+    },
+    {
+      "id": "E18",
+      "source": "Ren2016",
+      "locator": "Abstract",
+      "basis": "external",
+      "finding": "A hairpin nanocarrier unlocked sequentially by two aptamers at the target cell membrane achieves cell-subtype-specific siRNA delivery.",
+      "scope": "Cultured cells; siRNA; not a multi-state device."
+    },
+    {
+      "id": "E19",
+      "source": "SJTU2023",
+      "locator": "News item, 16 August 2023",
+      "basis": "external",
+      "finding": "The institutional release says the device resolves the temporal order of environmental signals in real time and achieves hierarchical CRISPR delivery in living cells.",
+      "scope": "Institutional framing in Chinese media."
+    },
+    {
+      "id": "E20",
+      "source": "FanLab",
+      "locator": "Faculty profile",
+      "basis": "external",
+      "finding": "Chunhai Fan is a chair professor at Shanghai Jiao Tong University and a CAS academician working on DNA nanotechnology, DNA computing and storage; his profile lists earlier DNA framework, DNA circuit and nanomachine papers, including a Nature 2023 DNA gate array.",
+      "scope": "Institutional page accessed 30 December 2026."
+    },
+    {
+      "id": "E21",
+      "source": "OpenAlex",
+      "locator": "OpenAlex work record and citing works; Crossref record; Nature metrics page (OpenAlex, Crossref, NatureMetrics)",
+      "basis": "external",
+      "finding": "OpenAlex lists 54 citing works (28 dated 2026); Crossref lists 41 cited-by and no correction, retraction or update relation; the publisher's metrics page shows Altmetric 26 with two news outlets.",
+      "scope": "Bibliometric and attention metadata, 30 December 2026; not used to judge maturity."
+    },
+    {
+      "id": "E22",
+      "source": "GitHub",
+      "locator": "Repository README",
+      "basis": "external",
+      "finding": "Code and simulation inputs (oxDNA, GROMACS) for the device are public under an MIT licence.",
+      "scope": "Code availability."
+    },
+    {
+      "id": "E23",
+      "source": "P",
+      "locator": "Introduction",
+      "basis": "inspected",
+      "finding": "The authors state that the temporal order of signals cannot be resolved by combinational logic, that DNA state machines have so far been built in test tubes, and that their use in living cells is unexplored.",
+      "scope": "Authors' framing of the gap."
+    },
+    {
+      "id": "E24",
+      "source": "LiLab",
+      "locator": "Research profile",
+      "basis": "external",
+      "finding": "Jiang Li has been a research professor at Shanghai University since June 2023 (previously SINAP 2009–2018 and SARI 2018–2023), working on nucleic acid molecular machines and their theranostic applications in living cells.",
+      "scope": "Institutional page accessed 30 December 2026."
+    }
+  ],
+  "questions": {
+    "public": "Can a tiny synthetic device respond to the order in which molecular signals arrive, not just to which signals are present, the way a cell does?",
+    "field": "DNA strand-displacement circuits can compute combinations of cues and can run in mammalian cells, but a DNA nanostructure that switches state according to the temporal order of inputs has not been shown to work inside living cells.",
+    "study": "Can a six-helix DNA framework with four strand-displacement locks act as a reversible state machine that switches according to the order of molecular inputs and gate CRISPR–Cas9 delivery and activity inside living cells?"
+  },
+  "assessments": [
+    {
+      "id": "C1",
+      "claim": "Six distinct structural states (S1–S6) of a four-lock six-helix DNA framework form as designed and can be told apart by shape and by a three-colour fluorescence pattern.",
+      "evidence": [
+        "E1",
+        "E2"
+      ],
+      "outcome": "well supported",
+      "reason": "AFM, native gel and three-colour fluorescence resolve the six designed configurations and oxDNA simulations predict the same lock distances.",
+      "boundary": "Shown in buffer at 4:1 key-to-device ratios; the six states are a designed subset of the 16 possible lock combinations."
+    },
+    {
+      "id": "C2",
+      "claim": "The route through those states depends on the order of DNA keys, and relocking strands reverse the transition, so the device behaves as a history-dependent state machine in vitro.",
+      "evidence": [
+        "E3"
+      ],
+      "outcome": "well supported",
+      "reason": "Four key orders give four different intermediate states (S2, S3, S4, S5) before full opening, simultaneous keys skip the intermediate, and relocking strands return S4 to S1.",
+      "boundary": "Test-tube kinetics at 300 nM with synthetic keys; the faster switch than a larger origami robot (over 10 h) is a literature comparison, not a head-to-head test."
+    },
+    {
+      "id": "C3",
+      "claim": "In cultured MCF-7 cells the framework opens at the membrane in response to nucleolin and inside cells in response to a delivered DNA key or ATP, and the nucleolin-responsive version enters cells more readily.",
+      "evidence": [
+        "E4",
+        "E5"
+      ],
+      "outcome": "supported with qualifications",
+      "reason": "The FRET D/A ratio changes in the expected direction with each cue, while no-key and lock-free controls stay closed.",
+      "boundary": "Ratiometric FRET in fluorescent puncta (n = 20) reports average opening of a two-lock gate, not single-molecule states; no normal-cell comparison of opening or uptake."
+    },
+    {
+      "id": "C4",
+      "claim": "Coupling the framework to a CRISPR guide makes targeting depend on the delivered key and, in test tubes, on the order of cues.",
+      "evidence": [
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "outcome": "supported with qualifications",
+      "reason": "Key-triggered sgRNA release produces condensed nuclear dCas9–EGFP spots and EGFP loss, and plasmid cleavage requires nucleolin before key.",
+      "boundary": "The reversed-order control exists only in the test tube; in cells the sequence is fixed by the dosing schedule (membrane cue first, key 4 h later); telomere binding is inferred from punctate morphology, not a telomere marker."
+    },
+    {
+      "id": "C5",
+      "claim": "The reported ~20% reduction in EGFP-positive cells overstates the key-dependent editing gain, which is about 11 percentage points above the complex-alone control.",
+      "evidence": [
+        "E7",
+        "E8"
+      ],
+      "outcome": "partially supported",
+      "reason": "Gated EGFP-negative fractions were 3.1% untreated, 8.6% with DFSM–sgRNA alone and 19.5% with key; T7E1 cleavage products appear only in the key group (n = 2).",
+      "boundary": "One cell line and one guide RNA; no off-target, viability or normal-cell editing tests reported."
+    },
+    {
+      "id": "C6",
+      "claim": "No earlier DNA nanostructure state machine operating inside living mammalian cells was found; the closest precedents are a test-tube temporal-order DNA state machine and in-cell logic gates.",
+      "evidence": [
+        "E9",
+        "E10",
+        "E11",
+        "E18",
+        "E20",
+        "E24",
+        "E23",
+        "E21"
+      ],
+      "outcome": "supported with qualifications",
+      "reason": "Bounded searches found temporal-order DNA state machines only in test tubes (Liu2022), DNA computing in mammalian cells only as combinational logic (Groves2016, Douglas2012), and in-cell state machines only as genetically encoded recombinase registers in bacteria (Roquet2016).",
+      "boundary": "A bounded search cannot prove a global first; sequential aptamer locks at the cell membrane had already been used to gate siRNA (Ren2016), so order-responsive unlocking at membranes was not itself new."
+    },
+    {
+      "id": "C7",
+      "claim": "The work establishes a capability at proof-of-concept stage, a DNA nanostructure that carries a reversible state inside mammalian cells and can gate CRISPR delivery, rather than a therapy.",
+      "evidence": [
+        "E7",
+        "E8",
+        "E13",
+        "E17"
+      ],
+      "outcome": "supported with qualifications",
+      "reason": "In-cell data come from one cultured cell line and one guide RNA; the group's later work scales intracellular circuits (Sun2025), and independent logic-gated CRISPR carriers have already been tested in mice (Pan2024).",
+      "boundary": "No animal, pharmacokinetic, immunogenicity or toxicity data; 'living cells' means cultured MCF-7 cells."
+    },
+    {
+      "id": "C8",
+      "claim": "The tumour-recognition step rests on an AS1411–nucleolin interaction whose selectivity and mechanism are debated in the independent literature.",
+      "evidence": [
+        "E4",
+        "E5",
+        "E8",
+        "E14",
+        "E15"
+      ],
+      "outcome": "partially supported",
+      "reason": "The paper shows nucleolin is abundant in MCF-7 and nearly absent in MCF-10A and that nucleolin-responsive locks raise uptake, but it does not test delivery or editing in normal cells; AS1411's uptake mechanism has been challenged since 2010 and its Phase 2b trial was terminated for pharmacokinetics and low potency.",
+      "boundary": "Internal data support nucleolin-dependent opening in one tumour line; tumour selectivity in vivo is untested."
+    },
+    {
+      "id": "C9",
+      "claim": "A six-helix DNA framework acts as an order-sensitive, reversible state machine in test tubes and as a cue-gated CRISPR delivery switch in cultured cells, but order-sensing inside cells was not demonstrated.",
+      "evidence": [
+        "E1",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "outcome": "supported with qualifications",
+      "reason": "Six states and four order-dependent paths are shown in vitro; in cells, membrane-triggered and key-triggered opening and key-dependent CRISPR targeting are shown.",
+      "boundary": "Only one two-lock opening event per cell experiment; order sensitivity in cells untested; editing effect modest."
+    },
+    {
+      "id": "C10",
+      "claim": "Before this study, DNA devices working in cells implemented combinational logic, and a temporal-order DNA state machine had been built only in test tubes.",
+      "evidence": [
+        "E9",
+        "E10",
+        "E11",
+        "E12",
+        "E16",
+        "E23"
+      ],
+      "outcome": "well supported",
+      "reason": "Independent precedents and a 2025 review agree on this prior state.",
+      "boundary": "Limited to the sources retrieved; the review notes that most DNA nanotechnology still operates in vitro."
+    }
+  ],
+  "argument": [
+    {
+      "id": "A1",
+      "depends_on": [],
+      "question": "Can a six-helix bundle with four locks be assembled into distinguishable structural states?",
+      "role": "establish",
+      "claim": "C1",
+      "contribution": "Shows the device has the distinct, readable states a state machine needs, in buffer."
+    },
+    {
+      "id": "A2",
+      "depends_on": [
+        "A1"
+      ],
+      "question": "Does the order of keys change the route between states, and can the switch be reversed?",
+      "role": "establish",
+      "claim": "C2",
+      "contribution": "Establishes history-dependent switching and reversibility in test tubes."
+    },
+    {
+      "id": "A3",
+      "depends_on": [
+        "A1"
+      ],
+      "question": "Does the device open in response to cues on and inside cultured cells?",
+      "role": "extend",
+      "claim": "C3",
+      "contribution": "Moves the state machine into living cells, but only single two-lock opening events were tracked."
+    },
+    {
+      "id": "A4",
+      "depends_on": [
+        "A3"
+      ],
+      "question": "Can the opened device release a CRISPR guide so that targeting depends on the cue?",
+      "role": "extend",
+      "claim": "C4",
+      "contribution": "Links the state machine to a gene-editing output and shows order sensitivity in a cell-free assay."
+    },
+    {
+      "id": "A5",
+      "depends_on": [
+        "A4"
+      ],
+      "question": "How large is the key-dependent editing effect in cells?",
+      "role": "qualify",
+      "claim": "C5",
+      "contribution": "Bounds the claim: 19.5% versus 8.6% EGFP-negative cells is a modest increment."
+    },
+    {
+      "id": "A6",
+      "depends_on": [
+        "A2",
+        "A3"
+      ],
+      "question": "What did the field already have, and is the in-cell state machine new?",
+      "role": "qualify",
+      "claim": "C6",
+      "contribution": "Places novelty against a test-tube temporal-order DNA device, in-cell logic gates and bacterial recombinase state machines."
+    },
+    {
+      "id": "A7",
+      "depends_on": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "question": "Can a six-helix DNA framework act as a reversible state machine that gates CRISPR in living cells?",
+      "role": "qualify",
+      "claim": "C9",
+      "contribution": "Answer: order-sensitive switching is established in test tubes; in cultured cells the device works as a cue-gated delivery switch, with order-sensing in cells left untested."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D001",
+      "action": "include",
+      "text": "A DNA framework that unlocks in sequence and gates CRISPR editing in cultured cells",
+      "claims": [
+        "C9"
+      ],
+      "evidence": [
+        "E1",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "section": "headline",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C9": [
+              "E1",
+              "E3",
+              "E4",
+              "E5",
+              "E6",
+              "E7",
+              "E8"
+            ]
+          },
+          "offset": [
+            21,
+            104
+          ]
+        }
+      ],
+      "offset": [
+        21,
+        104
+      ]
+    },
+    {
+      "id": "D002",
+      "action": "include",
+      "text": "Cells act on timing: a signal can mean different things depending on what arrived before.",
+      "claims": [
+        "C10"
+      ],
+      "evidence": [
+        "E23"
+      ],
+      "section": "glance",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C10": [
+              "E23"
+            ]
+          },
+          "offset": [
+            608,
+            697
+          ]
+        }
+      ],
+      "offset": [
+        608,
+        697
+      ]
+    },
+    {
+      "id": "D003",
+      "action": "include",
+      "text": "DNA circuits in mammalian cells have so far tested which cues are present, not the order they arrive in. [Groves2016](https://www.nature.com/articles/nnano.2015.278)",
+      "claims": [
+        "C10"
+      ],
+      "evidence": [
+        "E11"
+      ],
+      "section": "glance",
+      "paragraph": 1,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C10": [
+              "E11"
+            ]
+          },
+          "offset": [
+            698,
+            802
+          ]
+        }
+      ],
+      "offset": [
+        698,
+        863
+      ]
+    },
+    {
+      "id": "D004",
+      "action": "include",
+      "text": "A China-based team built a six-helix DNA bundle held shut by four strand-displacement locks.",
+      "claims": [
+        "C1"
+      ],
+      "evidence": [
+        "E1"
+      ],
+      "section": "glance",
+      "paragraph": 1,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C1": [
+              "E1"
+            ]
+          },
+          "offset": [
+            864,
+            956
+          ]
+        }
+      ],
+      "offset": [
+        864,
+        956
+      ]
+    },
+    {
+      "id": "D005",
+      "action": "include",
+      "text": "In test tubes, different key sequences sent it along different paths among six shapes, reversibly.",
+      "claims": [
+        "C2"
+      ],
+      "evidence": [
+        "E3"
+      ],
+      "section": "glance",
+      "paragraph": 1,
+      "sentence": 4,
+      "spans": [
+        {
+          "links": {
+            "C2": [
+              "E3"
+            ]
+          },
+          "offset": [
+            957,
+            1055
+          ]
+        }
+      ],
+      "offset": [
+        957,
+        1055
+      ]
+    },
+    {
+      "id": "D006",
+      "action": "include",
+      "text": "In cultured breast-cancer cells it opened on a membrane protein and, after a delivered key, released a CRISPR guide.",
+      "claims": [
+        "C3"
+      ],
+      "evidence": [
+        "E4"
+      ],
+      "section": "glance",
+      "paragraph": 1,
+      "sentence": 5,
+      "spans": [
+        {
+          "links": {
+            "C3": [
+              "E4"
+            ]
+          },
+          "offset": [
+            1056,
+            1172
+          ]
+        }
+      ],
+      "offset": [
+        1056,
+        1172
+      ]
+    },
+    {
+      "id": "D007",
+      "action": "include",
+      "text": "The editing gain was modest, and order-sensing itself was shown only outside cells.",
+      "claims": [
+        "C5"
+      ],
+      "evidence": [
+        "E7"
+      ],
+      "section": "glance",
+      "paragraph": 1,
+      "sentence": 6,
+      "spans": [
+        {
+          "links": {
+            "C5": [
+              "E7"
+            ]
+          },
+          "offset": [
+            1173,
+            1256
+          ]
+        }
+      ],
+      "offset": [
+        1173,
+        1256
+      ]
+    },
+    {
+      "id": "D008",
+      "action": "include",
+      "text": "Cells read their own history: a signal that triggers a decision in one state may do nothing in another, because what a cell does depends on what came before.",
+      "claims": [
+        "C10"
+      ],
+      "evidence": [
+        "E23"
+      ],
+      "section": "picture",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C10": [
+              "E23"
+            ]
+          },
+          "offset": [
+            1322,
+            1479
+          ]
+        }
+      ],
+      "offset": [
+        1322,
+        1479
+      ]
+    },
+    {
+      "id": "D009",
+      "action": "include",
+      "text": "DNA suits this kind of engineering, because short strands can be designed to displace one another and a folded DNA object can carry several such locks at once.",
+      "claims": [
+        "C10"
+      ],
+      "evidence": [
+        "E23"
+      ],
+      "section": "picture",
+      "paragraph": 1,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C10": [
+              "E23"
+            ]
+          },
+          "offset": [
+            1480,
+            1639
+          ]
+        }
+      ],
+      "offset": [
+        1480,
+        1639
+      ]
+    },
+    {
+      "id": "D010",
+      "action": "include",
+      "text": "DNA circuits tested inside mammalian cells have nonetheless computed combinations of cues, not sequences. [Groves2016](https://www.nature.com/articles/nnano.2015.278)",
+      "claims": [
+        "C10"
+      ],
+      "evidence": [
+        "E11"
+      ],
+      "section": "picture",
+      "paragraph": 1,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C10": [
+              "E11"
+            ]
+          },
+          "offset": [
+            1640,
+            1745
+          ]
+        }
+      ],
+      "offset": [
+        1640,
+        1806
+      ]
+    },
+    {
+      "id": "D011",
+      "action": "include",
+      "text": "A DNA state machine that senses the order of inputs had been built only in test tubes. [Liu2022](https://www.science.org/doi/10.1126/sciadv.abm9530)",
+      "claims": [
+        "C10"
+      ],
+      "evidence": [
+        "E9"
+      ],
+      "section": "picture",
+      "paragraph": 1,
+      "sentence": 4,
+      "spans": [
+        {
+          "links": {
+            "C10": [
+              "E9"
+            ]
+          },
+          "offset": [
+            1807,
+            1893
+          ]
+        }
+      ],
+      "offset": [
+        1807,
+        1955
+      ]
+    },
+    {
+      "id": "D012",
+      "action": "include",
+      "text": "So the question was whether a compact DNA framework could do the same inside a living cell, and use its states to control a gene-editing tool.",
+      "claims": [
+        "C9"
+      ],
+      "evidence": [
+        "E1",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "section": "picture",
+      "paragraph": 1,
+      "sentence": 5,
+      "spans": [
+        {
+          "links": {
+            "C9": [
+              "E1",
+              "E3",
+              "E4",
+              "E5",
+              "E6",
+              "E7",
+              "E8"
+            ]
+          },
+          "offset": [
+            1956,
+            2098
+          ]
+        }
+      ],
+      "offset": [
+        1956,
+        2098
+      ]
+    },
+    {
+      "id": "D013",
+      "action": "include",
+      "text": "**A six-helix DNA bundle with four strand-displacement locks folds into six shapes that can be told apart by their fluorescence.**",
+      "claims": [
+        "C1"
+      ],
+      "evidence": [
+        "E1",
+        "E2"
+      ],
+      "section": "findings",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C1": [
+              "E1",
+              "E2"
+            ]
+          },
+          "offset": [
+            2134,
+            2260
+          ]
+        }
+      ],
+      "offset": [
+        2132,
+        2262
+      ]
+    },
+    {
+      "id": "D014",
+      "action": "include",
+      "text": "Side-lock keys give a half-open rod, end-lock keys a V shape, four keys split the halves.",
+      "claims": [
+        "C1"
+      ],
+      "evidence": [
+        "E1"
+      ],
+      "section": "findings",
+      "paragraph": 1,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C1": [
+              "E1"
+            ]
+          },
+          "offset": [
+            2263,
+            2352
+          ]
+        }
+      ],
+      "offset": [
+        2263,
+        2352
+      ]
+    },
+    {
+      "id": "D015",
+      "action": "include",
+      "text": "Three dye–quencher pairs distinguish the six states at 95% confidence in nine repeats.",
+      "claims": [
+        "C1"
+      ],
+      "evidence": [
+        "E2"
+      ],
+      "section": "findings",
+      "paragraph": 1,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C1": [
+              "E2"
+            ]
+          },
+          "offset": [
+            2353,
+            2439
+          ]
+        }
+      ],
+      "offset": [
+        2353,
+        2439
+      ]
+    },
+    {
+      "id": "D016",
+      "action": "include",
+      "text": "**The path through those shapes depends on the order of the keys, and the switches can be reversed.**",
+      "claims": [
+        "C2"
+      ],
+      "evidence": [
+        "E3"
+      ],
+      "section": "findings",
+      "paragraph": 2,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C2": [
+              "E3"
+            ]
+          },
+          "offset": [
+            2443,
+            2540
+          ]
+        }
+      ],
+      "offset": [
+        2441,
+        2542
+      ]
+    },
+    {
+      "id": "D017",
+      "action": "include",
+      "text": "Keys 1,2 then 3,4 trace S1–S2–S6; 1,3 then 2,4 trace S1–S4–S6; all four at once jump S1 to S6.",
+      "claims": [
+        "C2"
+      ],
+      "evidence": [
+        "E3"
+      ],
+      "section": "findings",
+      "paragraph": 2,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C2": [
+              "E3"
+            ]
+          },
+          "offset": [
+            2543,
+            2637
+          ]
+        }
+      ],
+      "offset": [
+        2543,
+        2637
+      ]
+    },
+    {
+      "id": "D018",
+      "action": "include",
+      "text": "Relocking strands close it again, after which another pair can reopen it.",
+      "claims": [
+        "C2"
+      ],
+      "evidence": [
+        "E3"
+      ],
+      "section": "findings",
+      "paragraph": 2,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C2": [
+              "E3"
+            ]
+          },
+          "offset": [
+            2638,
+            2711
+          ]
+        }
+      ],
+      "offset": [
+        2638,
+        2711
+      ]
+    },
+    {
+      "id": "D019",
+      "action": "include",
+      "text": "The authors report one half-open state equilibrating in under 10 minutes, against over 10 hours cited for a larger origami robot.",
+      "claims": [
+        "C2"
+      ],
+      "evidence": [
+        "E3"
+      ],
+      "section": "findings",
+      "paragraph": 2,
+      "sentence": 4,
+      "spans": [
+        {
+          "links": {
+            "C2": [
+              "E3"
+            ]
+          },
+          "offset": [
+            2712,
+            2841
+          ]
+        }
+      ],
+      "offset": [
+        2712,
+        2841
+      ]
+    },
+    {
+      "id": "D020",
+      "action": "include",
+      "text": "**In cultured breast-cancer cells the device opens on a membrane protein and, separately, on a delivered DNA key.**",
+      "claims": [
+        "C3"
+      ],
+      "evidence": [
+        "E4"
+      ],
+      "section": "findings",
+      "paragraph": 3,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C3": [
+              "E4"
+            ]
+          },
+          "offset": [
+            2845,
+            2956
+          ]
+        }
+      ],
+      "offset": [
+        2843,
+        2958
+      ]
+    },
+    {
+      "id": "D021",
+      "action": "include",
+      "text": "Two AS1411 locks respond to nucleolin on MCF-7 cells, raising the donor-to-acceptor ratio over an hour while a control without them stays closed.",
+      "claims": [
+        "C3"
+      ],
+      "evidence": [
+        "E4"
+      ],
+      "section": "findings",
+      "paragraph": 3,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C3": [
+              "E4"
+            ]
+          },
+          "offset": [
+            2959,
+            3104
+          ]
+        }
+      ],
+      "offset": [
+        2959,
+        3104
+      ]
+    },
+    {
+      "id": "D022",
+      "action": "include",
+      "text": "The bundle enters cells better than single-stranded DNA, and a key added four hours later meets it in about 44% of puncta.",
+      "claims": [
+        "C3"
+      ],
+      "evidence": [
+        "E5"
+      ],
+      "section": "findings",
+      "paragraph": 3,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C3": [
+              "E5"
+            ]
+          },
+          "offset": [
+            3105,
+            3227
+          ]
+        }
+      ],
+      "offset": [
+        3105,
+        3227
+      ]
+    },
+    {
+      "id": "D023",
+      "action": "include",
+      "text": "**The device can gate a CRISPR guide in cultured cells, but order-sensing was shown only in test tubes and the editing gain was small.**",
+      "claims": [
+        "C9"
+      ],
+      "evidence": [
+        "E6",
+        "E7"
+      ],
+      "section": "findings",
+      "paragraph": 4,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C9": [
+              "E6",
+              "E7"
+            ]
+          },
+          "offset": [
+            3231,
+            3363
+          ]
+        }
+      ],
+      "offset": [
+        3229,
+        3365
+      ]
+    },
+    {
+      "id": "D024",
+      "action": "include",
+      "text": "Nucleolin then key cut about 68% of plasmids; key first left cutting suppressed.",
+      "claims": [
+        "C4"
+      ],
+      "evidence": [
+        "E6"
+      ],
+      "section": "findings",
+      "paragraph": 4,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C4": [
+              "E6"
+            ]
+          },
+          "offset": [
+            3366,
+            3446
+          ]
+        }
+      ],
+      "offset": [
+        3366,
+        3446
+      ]
+    },
+    {
+      "id": "D025",
+      "action": "include",
+      "text": "In cells the key gave condensed nuclear dCas9–EGFP spots consistent with telomeres; without it the signal stayed diffuse.",
+      "claims": [
+        "C4"
+      ],
+      "evidence": [
+        "E6"
+      ],
+      "section": "findings",
+      "paragraph": 4,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C4": [
+              "E6"
+            ]
+          },
+          "offset": [
+            3447,
+            3568
+          ]
+        }
+      ],
+      "offset": [
+        3447,
+        3568
+      ]
+    },
+    {
+      "id": "D026",
+      "action": "include",
+      "text": "With an EGFP guide and key, 19.5% of cells were EGFP-negative against 8.6% without the key and 3.1% untreated.",
+      "claims": [
+        "C5"
+      ],
+      "evidence": [
+        "E7"
+      ],
+      "section": "findings",
+      "paragraph": 4,
+      "sentence": 4,
+      "spans": [
+        {
+          "links": {
+            "C5": [
+              "E7"
+            ]
+          },
+          "offset": [
+            3569,
+            3679
+          ]
+        }
+      ],
+      "offset": [
+        3569,
+        3679
+      ]
+    },
+    {
+      "id": "D027",
+      "action": "include",
+      "text": "Order-sensing DNA state machines had been shown only in test tubes. [Liu2022](https://www.science.org/doi/10.1126/sciadv.abm9530)",
+      "claims": [
+        "C6"
+      ],
+      "evidence": [
+        "E9"
+      ],
+      "section": "findings",
+      "paragraph": 4,
+      "sentence": 5,
+      "spans": [
+        {
+          "links": {
+            "C6": [
+              "E9"
+            ]
+          },
+          "offset": [
+            3680,
+            3747
+          ]
+        }
+      ],
+      "offset": [
+        3680,
+        3809
+      ]
+    },
+    {
+      "id": "D028",
+      "action": "include",
+      "text": "DNA computing has largely been a test-tube pursuit, and what ran inside cells was combinational logic: gates that check whether cues are present. [Jung2025](https://spj.science.org/doi/10.34133/icomputing.0112)",
+      "claims": [
+        "C10"
+      ],
+      "evidence": [
+        "E16"
+      ],
+      "section": "matters",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C10": [
+              "E16"
+            ]
+          },
+          "offset": [
+            3868,
+            4013
+          ]
+        }
+      ],
+      "offset": [
+        3868,
+        4078
+      ]
+    },
+    {
+      "id": "D029",
+      "action": "include",
+      "text": "This study adds a small, reversible device whose state depends on what happened before, and shows that it can hold a CRISPR guide in check until a cue arrives in cultured cells.",
+      "claims": [
+        "C9"
+      ],
+      "evidence": [
+        "E6"
+      ],
+      "section": "matters",
+      "paragraph": 1,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C9": [
+              "E6"
+            ]
+          },
+          "offset": [
+            4079,
+            4256
+          ]
+        }
+      ],
+      "offset": [
+        4079,
+        4256
+      ]
+    },
+    {
+      "id": "D030",
+      "action": "include",
+      "text": "That gives the field a way to make a payload conditional on a sequence of events rather than a single trigger, though order-sensing inside a cell and any effect in a living animal remain untested.",
+      "claims": [
+        "C9"
+      ],
+      "evidence": [
+        "E7"
+      ],
+      "section": "matters",
+      "paragraph": 1,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C9": [
+              "E7"
+            ]
+          },
+          "offset": [
+            4257,
+            4453
+          ]
+        }
+      ],
+      "offset": [
+        4257,
+        4453
+      ]
+    },
+    {
+      "id": "D031",
+      "action": "include",
+      "text": "**Order sensitivity was proven in test tubes, not in cells.**",
+      "claims": [
+        "C9"
+      ],
+      "evidence": [
+        "E3"
+      ],
+      "section": "limits",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C9": [
+              "E3"
+            ]
+          },
+          "offset": [
+            4489,
+            4550
+          ]
+        }
+      ],
+      "offset": [
+        4489,
+        4550
+      ]
+    },
+    {
+      "id": "D032",
+      "action": "include",
+      "text": "In cells the dosing schedule set the sequence: membrane cue first, key four hours later.",
+      "claims": [
+        "C9"
+      ],
+      "evidence": [
+        "E8"
+      ],
+      "section": "limits",
+      "paragraph": 1,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C9": [
+              "E8"
+            ]
+          },
+          "offset": [
+            4551,
+            4639
+          ]
+        }
+      ],
+      "offset": [
+        4551,
+        4639
+      ]
+    },
+    {
+      "id": "D033",
+      "action": "include",
+      "text": "**The editing gain is smaller than the headline number suggests.**",
+      "claims": [
+        "C5"
+      ],
+      "evidence": [
+        "E7"
+      ],
+      "section": "limits",
+      "paragraph": 2,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C5": [
+              "E7"
+            ]
+          },
+          "offset": [
+            4641,
+            4707
+          ]
+        }
+      ],
+      "offset": [
+        4641,
+        4707
+      ]
+    },
+    {
+      "id": "D034",
+      "action": "include",
+      "text": "EGFP-negative cells rose from 8.6% with the device alone to 19.5% with the key, against 3.1% untreated.",
+      "claims": [
+        "C5"
+      ],
+      "evidence": [
+        "E7"
+      ],
+      "section": "limits",
+      "paragraph": 2,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C5": [
+              "E7"
+            ]
+          },
+          "offset": [
+            4708,
+            4811
+          ]
+        }
+      ],
+      "offset": [
+        4708,
+        4811
+      ]
+    },
+    {
+      "id": "D035",
+      "action": "include",
+      "text": "Off-target cutting, viability and normal cells were not tested.",
+      "claims": [
+        "C5"
+      ],
+      "evidence": [
+        "E8"
+      ],
+      "section": "limits",
+      "paragraph": 2,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C5": [
+              "E8"
+            ]
+          },
+          "offset": [
+            4812,
+            4875
+          ]
+        }
+      ],
+      "offset": [
+        4812,
+        4875
+      ]
+    },
+    {
+      "id": "D036",
+      "action": "include",
+      "text": "**The tumour-recognition step relies on a debated aptamer.** [ReyesReyes2010](https://pubmed.ncbi.nlm.nih.gov/20861190/)",
+      "claims": [
+        "C8"
+      ],
+      "evidence": [
+        "E14"
+      ],
+      "section": "limits",
+      "paragraph": 3,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C8": [
+              "E14"
+            ]
+          },
+          "offset": [
+            4877,
+            4937
+          ]
+        }
+      ],
+      "offset": [
+        4877,
+        4997
+      ]
+    },
+    {
+      "id": "D037",
+      "action": "include",
+      "text": "AS1411's uptake mechanism has been contested since 2010, and its Phase 2b trial failed on clearance and potency. [Carvalho2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6538641/)",
+      "claims": [
+        "C8"
+      ],
+      "evidence": [
+        "E15"
+      ],
+      "section": "limits",
+      "paragraph": 3,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C8": [
+              "E15"
+            ]
+          },
+          "offset": [
+            4998,
+            5110
+          ]
+        }
+      ],
+      "offset": [
+        4998,
+        5176
+      ]
+    },
+    {
+      "id": "D038",
+      "action": "include",
+      "text": "The paper shows nucleolin is high in MCF-7 and low in MCF-10A but never tests normal-cell delivery or editing.",
+      "claims": [
+        "C8"
+      ],
+      "evidence": [
+        "E8"
+      ],
+      "section": "limits",
+      "paragraph": 3,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C8": [
+              "E8"
+            ]
+          },
+          "offset": [
+            5177,
+            5287
+          ]
+        }
+      ],
+      "offset": [
+        5177,
+        5287
+      ]
+    },
+    {
+      "id": "D039",
+      "action": "include",
+      "text": "The public payoff is a clear idea: a nanodevice that, like a cell, responds to the sequence of signals rather than to a checklist.",
+      "claims": [
+        "C9"
+      ],
+      "evidence": [
+        "E1",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7",
+        "E8"
+      ],
+      "section": "verdict",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C9": [
+              "E1",
+              "E3",
+              "E4",
+              "E5",
+              "E6",
+              "E7",
+              "E8"
+            ]
+          },
+          "offset": [
+            5351,
+            5481
+          ]
+        }
+      ],
+      "offset": [
+        5351,
+        5481
+      ]
+    },
+    {
+      "id": "D040",
+      "action": "include",
+      "text": "It belongs in a feature on programmable DNA nanodevices or logic-gated gene editing rather than a standalone story.",
+      "claims": [
+        "C7"
+      ],
+      "evidence": [
+        "E7"
+      ],
+      "section": "verdict",
+      "paragraph": 1,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C7": [
+              "E7"
+            ]
+          },
+          "offset": [
+            5482,
+            5597
+          ]
+        }
+      ],
+      "offset": [
+        5482,
+        5597
+      ]
+    },
+    {
+      "id": "D041",
+      "action": "include",
+      "text": "A writer who does cover it must say that order-sensing was shown in test tubes and that editing gains in cells were small.",
+      "claims": [
+        "C5"
+      ],
+      "evidence": [
+        "E7",
+        "E8"
+      ],
+      "section": "verdict",
+      "paragraph": 1,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C5": [
+              "E7",
+              "E8"
+            ]
+          },
+          "offset": [
+            5598,
+            5720
+          ]
+        }
+      ],
+      "offset": [
+        5598,
+        5720
+      ]
+    },
+    {
+      "id": "D042",
+      "action": "include",
+      "text": "Independent teams have already built CRISPR carriers that release cargo only when two tumour hallmarks coincide. [Pan2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10840398/)",
+      "claims": [
+        "C7"
+      ],
+      "evidence": [
+        "E13"
+      ],
+      "section": "leads",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C7": [
+              "E13"
+            ]
+          },
+          "offset": [
+            5833,
+            5945
+          ]
+        }
+      ],
+      "offset": [
+        5833,
+        6007
+      ]
+    },
+    {
+      "id": "D043",
+      "action": "include",
+      "text": "One degrades only in acid plus hypoxia and gave about 32% EGFP loss in cells and 25% EGFP-negative cells in mouse tumours. [Pan2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10840398/)",
+      "claims": [
+        "C7"
+      ],
+      "evidence": [
+        "E13"
+      ],
+      "section": "leads",
+      "paragraph": 1,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C7": [
+              "E13"
+            ]
+          },
+          "offset": [
+            6008,
+            6130
+          ]
+        }
+      ],
+      "offset": [
+        6008,
+        6192
+      ]
+    },
+    {
+      "id": "D044",
+      "action": "include",
+      "text": "Such gates test coincidence; this framework asks whether order buys extra control.",
+      "claims": [
+        "C9"
+      ],
+      "evidence": [
+        "E6"
+      ],
+      "section": "leads",
+      "paragraph": 1,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C9": [
+              "E6"
+            ]
+          },
+          "offset": [
+            6193,
+            6275
+          ]
+        }
+      ],
+      "offset": [
+        6193,
+        6275
+      ]
+    },
+    {
+      "id": "D045",
+      "action": "include",
+      "text": "Comparing the two shows where smart delivery stands. [Pan2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10840398/)",
+      "claims": [
+        "C7"
+      ],
+      "evidence": [
+        "E13"
+      ],
+      "section": "leads",
+      "paragraph": 1,
+      "sentence": 4,
+      "spans": [
+        {
+          "links": {
+            "C7": [
+              "E13"
+            ]
+          },
+          "offset": [
+            6276,
+            6328
+          ]
+        }
+      ],
+      "offset": [
+        6276,
+        6390
+      ]
+    },
+    {
+      "id": "D046",
+      "action": "include",
+      "text": "AS1411 was reported to enter cancer cells by macropinocytosis and to need nucleolin only for later, self-amplified uptake, results its authors called inconsistent with the receptor model. [ReyesReyes2010](https://pubmed.ncbi.nlm.nih.gov/20861190/)",
+      "claims": [
+        "C8"
+      ],
+      "evidence": [
+        "E14"
+      ],
+      "section": "leads",
+      "paragraph": 2,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C8": [
+              "E14"
+            ]
+          },
+          "offset": [
+            6464,
+            6651
+          ]
+        }
+      ],
+      "offset": [
+        6464,
+        6711
+      ]
+    },
+    {
+      "id": "D047",
+      "action": "include",
+      "text": "Its Phase 2b trial was terminated for rapid clearance and low potency. [Carvalho2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6538641/)",
+      "claims": [
+        "C8"
+      ],
+      "evidence": [
+        "E15"
+      ],
+      "section": "leads",
+      "paragraph": 2,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C8": [
+              "E15"
+            ]
+          },
+          "offset": [
+            6712,
+            6782
+          ]
+        }
+      ],
+      "offset": [
+        6712,
+        6848
+      ]
+    },
+    {
+      "id": "D048",
+      "action": "include",
+      "text": "This framework uses two AS1411 locks on nucleolin but never tests normal cells.",
+      "claims": [
+        "C8"
+      ],
+      "evidence": [
+        "E4"
+      ],
+      "section": "leads",
+      "paragraph": 2,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C8": [
+              "E4"
+            ]
+          },
+          "offset": [
+            6849,
+            6928
+          ]
+        }
+      ],
+      "offset": [
+        6849,
+        6928
+      ]
+    },
+    {
+      "id": "D049",
+      "action": "include",
+      "text": "Auditing that step would show how much tumour targeting rests on a contested claim. [Carvalho2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6538641/)",
+      "claims": [
+        "C8"
+      ],
+      "evidence": [
+        "E15"
+      ],
+      "section": "leads",
+      "paragraph": 2,
+      "sentence": 4,
+      "spans": [
+        {
+          "links": {
+            "C8": [
+              "E15"
+            ]
+          },
+          "offset": [
+            6929,
+            7012
+          ]
+        }
+      ],
+      "offset": [
+        6929,
+        7078
+      ]
+    },
+    {
+      "id": "D050",
+      "action": "include",
+      "text": "The work was led by Chunhai Fan at Shanghai Jiao Tong University, a CAS academician working on DNA nanotechnology, computing and storage, and by Jiang Li, now at Shanghai University after posts at the Shanghai Institute of Applied Physics and the Shanghai Advanced Research Institute. [FanLab](https://scce.sjtu.edu.cn/en/Faculty_Directory/194.html) [LiLab](https://mbio.shu.edu.cn/EN_Version/Jiang_Li_.htm)",
+      "claims": [
+        "C6"
+      ],
+      "evidence": [
+        "E20",
+        "E24"
+      ],
+      "section": "team",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C6": [
+              "E20",
+              "E24"
+            ]
+          },
+          "offset": [
+            7128,
+            7412
+          ]
+        }
+      ],
+      "offset": [
+        7128,
+        7535
+      ]
+    },
+    {
+      "id": "D051",
+      "action": "include",
+      "text": "Both list earlier DNA-framework, DNA-circuit and nanomachine papers. [FanLab](https://scce.sjtu.edu.cn/en/Faculty_Directory/194.html) [LiLab](https://mbio.shu.edu.cn/EN_Version/Jiang_Li_.htm)",
+      "claims": [
+        "C6"
+      ],
+      "evidence": [
+        "E20",
+        "E24"
+      ],
+      "section": "team",
+      "paragraph": 1,
+      "sentence": 2,
+      "spans": [
+        {
+          "links": {
+            "C6": [
+              "E20",
+              "E24"
+            ]
+          },
+          "offset": [
+            7536,
+            7604
+          ]
+        }
+      ],
+      "offset": [
+        7536,
+        7727
+      ]
+    },
+    {
+      "id": "D052",
+      "action": "include",
+      "text": "The study was funded by Chinese public programmes and declares no competing interests.",
+      "claims": [
+        "C7"
+      ],
+      "evidence": [
+        "E8"
+      ],
+      "section": "team",
+      "paragraph": 1,
+      "sentence": 3,
+      "spans": [
+        {
+          "links": {
+            "C7": [
+              "E8"
+            ]
+          },
+          "offset": [
+            7728,
+            7814
+          ]
+        }
+      ],
+      "offset": [
+        7728,
+        7814
+      ]
+    },
+    {
+      "id": "D053",
+      "action": "include",
+      "text": "A device whose next state depends on its current state as well as the new input, so order can change the outcome.",
+      "claims": [
+        "C2"
+      ],
+      "evidence": [
+        "E3"
+      ],
+      "section": "terms",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C2": [
+              "E3"
+            ]
+          },
+          "offset": [
+            7911,
+            8024
+          ]
+        }
+      ],
+      "offset": [
+        7911,
+        8024
+      ]
+    },
+    {
+      "id": "D054",
+      "action": "include",
+      "text": "A DNA key binds a short exposed toehold and displaces an incumbent strand by competition, opening a lock without enzymes.",
+      "claims": [
+        "C1"
+      ],
+      "evidence": [
+        "E1"
+      ],
+      "section": "terms",
+      "paragraph": 2,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C1": [
+              "E1"
+            ]
+          },
+          "offset": [
+            8068,
+            8189
+          ]
+        }
+      ],
+      "offset": [
+        8068,
+        8189
+      ]
+    },
+    {
+      "id": "D055",
+      "action": "include",
+      "text": "A rigid DNA framework of two three-helix half-tubes joined into a rod about 22 nm long and 7.5 nm wide.",
+      "claims": [
+        "C1"
+      ],
+      "evidence": [
+        "E1"
+      ],
+      "section": "terms",
+      "paragraph": 3,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C1": [
+              "E1"
+            ]
+          },
+          "offset": [
+            8213,
+            8316
+          ]
+        }
+      ],
+      "offset": [
+        8213,
+        8316
+      ]
+    },
+    {
+      "id": "D056",
+      "action": "include",
+      "text": "A DNA aptamer that binds nucleolin, a protein abundant on some tumour cell surfaces and in nucleoli; its selectivity is debated. [ReyesReyes2010](https://pubmed.ncbi.nlm.nih.gov/20861190/)",
+      "claims": [
+        "C8"
+      ],
+      "evidence": [
+        "E14"
+      ],
+      "section": "terms",
+      "paragraph": 4,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C8": [
+              "E14"
+            ]
+          },
+          "offset": [
+            8338,
+            8466
+          ]
+        }
+      ],
+      "offset": [
+        8338,
+        8526
+      ]
+    },
+    {
+      "id": "D057",
+      "action": "include",
+      "text": "A guide RNA paired with an inactive Cas9 that binds a chosen DNA locus; here the guide is held until the key releases it.",
+      "claims": [
+        "C4"
+      ],
+      "evidence": [
+        "E6"
+      ],
+      "section": "terms",
+      "paragraph": 5,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C4": [
+              "E6"
+            ]
+          },
+          "offset": [
+            8549,
+            8670
+          ]
+        }
+      ],
+      "offset": [
+        8549,
+        8670
+      ]
+    },
+    {
+      "id": "D058",
+      "action": "include",
+      "text": "The focal paper — device design, test-tube switching, the cell experiments and their limits in one place. [P](https://www.nature.com/articles/s42256-023-00707-4)",
+      "claims": [
+        "C1"
+      ],
+      "evidence": [
+        "E1"
+      ],
+      "section": "reading",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C1": [
+              "E1"
+            ]
+          },
+          "offset": [
+            8705,
+            8810
+          ]
+        }
+      ],
+      "offset": [
+        8705,
+        8866
+      ]
+    },
+    {
+      "id": "D059",
+      "action": "include",
+      "text": "Liu et al. 2022 — the closest precedent, a temporal-order DNA state machine on origami run in test tubes. [Liu2022](https://www.science.org/doi/10.1126/sciadv.abm9530)",
+      "claims": [
+        "C10"
+      ],
+      "evidence": [
+        "E9"
+      ],
+      "section": "reading",
+      "paragraph": 2,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C10": [
+              "E9"
+            ]
+          },
+          "offset": [
+            8868,
+            8973
+          ]
+        }
+      ],
+      "offset": [
+        8868,
+        9035
+      ]
+    },
+    {
+      "id": "D060",
+      "action": "include",
+      "text": "Groves et al. 2016 — DNA strand-exchange logic gates operating inside mammalian cells. [Groves2016](https://www.nature.com/articles/nnano.2015.278)",
+      "claims": [
+        "C10"
+      ],
+      "evidence": [
+        "E11"
+      ],
+      "section": "reading",
+      "paragraph": 3,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C10": [
+              "E11"
+            ]
+          },
+          "offset": [
+            9037,
+            9123
+          ]
+        }
+      ],
+      "offset": [
+        9037,
+        9184
+      ]
+    },
+    {
+      "id": "D061",
+      "action": "include",
+      "text": "Jung et al. 2025 — independent review of what it takes to run DNA circuits inside cells. [Jung2025](https://spj.science.org/doi/10.34133/icomputing.0112)",
+      "claims": [
+        "C10"
+      ],
+      "evidence": [
+        "E16"
+      ],
+      "section": "reading",
+      "paragraph": 4,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C10": [
+              "E16"
+            ]
+          },
+          "offset": [
+            9186,
+            9274
+          ]
+        }
+      ],
+      "offset": [
+        9186,
+        9339
+      ]
+    },
+    {
+      "id": "D062",
+      "action": "include",
+      "text": "Reyes-Reyes et al. 2010 — the study that challenged the nucleolin-receptor account of AS1411 uptake. [ReyesReyes2010](https://pubmed.ncbi.nlm.nih.gov/20861190/)",
+      "claims": [
+        "C8"
+      ],
+      "evidence": [
+        "E14"
+      ],
+      "section": "reading",
+      "paragraph": 5,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C8": [
+              "E14"
+            ]
+          },
+          "offset": [
+            9341,
+            9441
+          ]
+        }
+      ],
+      "offset": [
+        9341,
+        9501
+      ]
+    },
+    {
+      "id": "D063",
+      "action": "include",
+      "text": "Based on the paper, its Supplementary Information and source data, plus abstracts or full texts of cited and independent works retrieved on 30 December 2026; no independent replication of the in-cell experiments was found.",
+      "claims": [
+        "C6"
+      ],
+      "evidence": [
+        "E23"
+      ],
+      "section": "note",
+      "paragraph": 1,
+      "sentence": 1,
+      "spans": [
+        {
+          "links": {
+            "C6": [
+              "E23"
+            ]
+          },
+          "offset": [
+            9524,
+            9746
+          ]
+        }
+      ],
+      "offset": [
+        9524,
+        9746
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "question": "Could a gene-editing treatment switch on only when conditions are right?",
+      "relation": "contextual",
+      "reason": "Such gates test coincidence; the framework here asks whether adding the order of cues buys extra control.",
+      "selected": true,
+      "sources": [
+        "Pan2024"
+      ]
+    },
+    {
+      "question": "Is the device's cancer-recognition molecule really cancer-specific?",
+      "relation": "direct",
+      "reason": "The framework uses two AS1411 locks to open on nucleolin at the membrane of MCF-7 cells, yet the paper does not test delivery or editing in normal cells.",
+      "selected": true,
+      "sources": [
+        "ReyesReyes2010",
+        "Carvalho2019"
+      ]
+    },
+    {
+      "selected": false,
+      "question": "Could engineered cells be made to record the order of past events?",
+      "relation": "thematic",
+      "reason": "The paper already cites genetically encoded recombinase state machines (Roquet 2016), and the idea opens no new trail specific to this device.",
+      "sources": [
+        "Roquet2016"
+      ]
+    },
+    {
+      "selected": false,
+      "question": "What can a virus teach a nanobot?",
+      "relation": "thematic",
+      "reason": "The viral-invasion analogy appears only as a rhetorical frame in the abstract; no experiment in the paper tests it.",
+      "sources": []
+    }
+  ],
+  "editorial": {
+    "fit": "supporting",
+    "review": "The public payoff is a clear idea, a nanodevice that responds to the sequence of signals rather than to a checklist, illustrated by a DNA framework that gates a CRISPR guide in cultured cells. Evidence is a single-group proof of concept: order sensitivity was shown in test tubes only, in cells one two-lock opening was tracked, and the key-dependent editing increment was about 11 percentage points. It belongs in a wider piece on programmable DNA nanodevices or logic-gated gene editing; a standalone story would have to centre on the order-sensing concept and state both limits. The AS1411 controversy supplies an independent reporting hook.",
+    "text": "The public payoff is a clear idea: a nanodevice that, like a cell, responds to the sequence of signals rather than to a checklist. It belongs in a feature on programmable DNA nanodevices or logic-gated gene editing rather than a standalone story. A writer who does cover it must say that order-sensing was shown in test tubes and that editing gains in cells were small.",
+    "claims": [
+      "C9",
+      "C7",
+      "C5"
+    ]
+  },
+  "source_decisions": {
+    "P": [
+      "D001",
+      "D002",
+      "D004",
+      "D005",
+      "D006",
+      "D007",
+      "D008",
+      "D009",
+      "D012",
+      "D013",
+      "D014",
+      "D015",
+      "D016",
+      "D017",
+      "D018",
+      "D019",
+      "D020",
+      "D021",
+      "D022",
+      "D023",
+      "D024",
+      "D025",
+      "D026",
+      "D029",
+      "D030",
+      "D031",
+      "D032",
+      "D033",
+      "D034",
+      "D035",
+      "D038",
+      "D039",
+      "D040",
+      "D041",
+      "D044",
+      "D048",
+      "D052",
+      "D053",
+      "D054",
+      "D055",
+      "D057",
+      "D058",
+      "D063"
+    ],
+    "SuppInfo": [],
+    "SourceData": [],
+    "Liu2022": [
+      "D011",
+      "D027",
+      "D059"
+    ],
+    "Roquet2016": [],
+    "Groves2016": [
+      "D003",
+      "D010",
+      "D060"
+    ],
+    "Douglas2012": [],
+    "Ren2016": [],
+    "Sun2025": [],
+    "Jung2025": [
+      "D028",
+      "D061"
+    ],
+    "Pan2024": [
+      "D042",
+      "D043",
+      "D045"
+    ],
+    "ReyesReyes2010": [
+      "D036",
+      "D046",
+      "D056",
+      "D062"
+    ],
+    "Carvalho2019": [
+      "D037",
+      "D047",
+      "D049"
+    ],
+    "SJTU2023": [],
+    "FanLab": [
+      "D050",
+      "D051"
+    ],
+    "LiLab": [
+      "D050",
+      "D051"
+    ],
+    "OpenAlex": [],
+    "Crossref": [],
+    "NatureMetrics": [],
+    "GitHub": []
+  },
+  "brief_sha256": "7939bef76dd554b1f82e04fee99b915b106ff161dbce22f14e7528320e433365",
+  "claim_decisions": {
+    "C1": [
+      "D004",
+      "D013",
+      "D014",
+      "D015",
+      "D054",
+      "D055",
+      "D058"
+    ],
+    "C2": [
+      "D005",
+      "D016",
+      "D017",
+      "D018",
+      "D019",
+      "D053"
+    ],
+    "C3": [
+      "D006",
+      "D020",
+      "D021",
+      "D022"
+    ],
+    "C4": [
+      "D024",
+      "D025",
+      "D057"
+    ],
+    "C5": [
+      "D007",
+      "D026",
+      "D033",
+      "D034",
+      "D035",
+      "D041"
+    ],
+    "C6": [
+      "D027",
+      "D050",
+      "D051",
+      "D063"
+    ],
+    "C7": [
+      "D040",
+      "D042",
+      "D043",
+      "D045",
+      "D052"
+    ],
+    "C8": [
+      "D036",
+      "D037",
+      "D038",
+      "D046",
+      "D047",
+      "D048",
+      "D049",
+      "D056",
+      "D062"
+    ],
+    "C9": [
+      "D001",
+      "D012",
+      "D023",
+      "D029",
+      "D030",
+      "D031",
+      "D032",
+      "D039",
+      "D044"
+    ],
+    "C10": [
+      "D002",
+      "D003",
+      "D008",
+      "D009",
+      "D010",
+      "D011",
+      "D028",
+      "D059",
+      "D060",
+      "D061"
+    ]
+  }
+}
