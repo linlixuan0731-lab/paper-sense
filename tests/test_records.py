@@ -1,4 +1,4 @@
-"""Exercise real saved records and deliberately broken copies in memory."""
+"""Exercise generated records and deliberately broken copies in memory."""
 import json
 import subprocess
 import sys
@@ -7,23 +7,25 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-EXAMPLE = ROOT / "tests" / "fixtures" / "window-film"
+FIXTURE = ROOT / "tests/fixtures/sample-record.json"
 SCRIPT = ROOT / "skill" / "paper-sense" / "scripts" / "validate.py"
+sys.path.insert(0, str(SCRIPT.parent))
+from stages import run
+from validate import check_method, measure
 
 
 class RecordTests(unittest.TestCase):
     def setUp(self):
-        self.data = json.loads((EXAMPLE / "evidence.json").read_text())
-        self.brief = (EXAMPLE / "research-brief.md").read_text()
-
-        # Adapt the archived layout in memory, preserving all wording and evidence.
-        before, rest = self.brief.split("## Part I — Background")
-        terms, rest = rest.split("### The Scientific Context")
-        self.brief = before + "## Part I — Understanding the Research\n\n### The Bigger Picture" + rest.replace(
-            "## Part II — The Study\n\n### The Research Question\n\n", "").replace(
-            "## Part III — Perspective", "## Part II — Assessing the Findings").replace(
-            "## Part IV — Discovering the Story", "## Part III — Discovering the Story").replace(
-            "## Sources & Further Reading", "## Research Resources" + terms + "### Sources & Further Reading")
+        import contextlib
+        import io
+        with tempfile.TemporaryDirectory() as temp, contextlib.redirect_stdout(io.StringIO()):
+            folder = Path(temp)
+            for name, data in json.loads(FIXTURE.read_text()).items():
+                (folder / (name + ".json")).write_text(json.dumps(data))
+            for phase in ("assess", "review", "publish"):
+                run(phase, folder)
+            self.data = json.loads((folder/"final/evidence.json").read_text(encoding="utf-8"))
+            self.brief = (folder/"final/research-brief.md").read_text(encoding="utf-8")
 
     def check(self, error=None):
         with tempfile.TemporaryDirectory() as folder:
@@ -46,14 +48,12 @@ class RecordTests(unittest.TestCase):
         self.check("misordered")
 
     def test_independent_counts(self):
-        import runpy
-        measure = runpy.run_path(str(SCRIPT))["measure"]
         core, resources, counts = measure(self.brief)
         self.assertEqual(measure(self.brief + " extra words")[:2], (core, resources + 2))
         self.assertEqual(measure(self.brief.replace("The authors propose", "[Label text](https://example.invalid) The authors propose")), (core, resources, counts))
         self.assertEqual(measure(self.brief.replace("The authors propose", "In summary the authors propose"))[:2], (core + 2, resources))
 
-    def test_adapted_fixture(self):
+    def test_current_fixture(self):
         self.check()
 
     def test_detached_branch(self):
@@ -81,49 +81,30 @@ class RecordTests(unittest.TestCase):
         self.check("Unknown source")
 
     def test_unsupported_citation(self):
-        d = self.data["decisions"][0]
-        old = d["text"]
-        d["text"] += " [Unrelated](https://example.invalid/)"
-        self.brief = self.brief.replace(old, d["text"])
-        self.check("Undeclared citation")
+        def index(key):
+            return {row["id"]: row for row in self.data[key]}
+        decisions = index("decisions")
+        next(iter(decisions.values()))["text"] += " [Unrelated](https://example.invalid/)"
+        with self.assertRaisesRegex(ValueError, "Undeclared citation"):
+            check_method(self.data, self.brief, index("assessments"), decisions,
+                         index("sources"), index("evidence"))
 
-    def add_lead(self):
-        # Synthetic identifiers and reserved domain test structure only.
-        url = "https://example.invalid/archive"
-        q = "Where was the reading made?"
-        self.data["sources"].append(dict(id="ARCH", title="Mock", access="excerpt", location=url,
-                                         role="Test only", relationship="independent context"))
-        self.data["context"]["sources"].append("ARCH")
-        self.data["evidence"].append(dict(id="EXT", source="ARCH", locator="Mock",
-                                         basis="external", finding="Mock", scope="Test"))
-        self.data["assessments"].append(dict(id="MOCK", claim="Mock", evidence=["EXT"],
-                                            outcome="not assessed", reason="Test", boundary="Mock"))
-        text = "Mock observation. [Test](" + url + ")"
-        self.data["decisions"].append(dict(id="TEST", claims=["MOCK"], action="include",
-                                          text=text, evidence=["EXT"], reason="Test"))
-        self.data["candidates"].append(dict(question=q, relation="contextual", selected=True,
-                                            sources=["ARCH"], reason="Test"))
-        self.data["context"]["reporting"].append(dict(question=q, sources=["ARCH"],
-                                                      discovery="Test", connection="Test", insight="Test"))
-        self.brief = self.brief.replace("## Research Resources",
-            f"### Further Reporting Directions\n\n**{q}** {text}\n\n## Research Resources")
+    def selected(self):
+        return next(item for item in self.data["candidates"] if item["selected"])
 
     def test_linked_lead(self):
-        self.add_lead()
+        self.assertIn("S1", self.selected()["sources"])
         self.check()
 
     def test_thematic(self):
-        self.add_lead()
-        self.data["candidates"][-1]["relation"] = "thematic"
+        self.selected()["relation"] = "thematic"
         self.check("Unsupported lead")
 
     def test_provenance(self):
-        self.add_lead()
         del self.data["sources"][-1]["relationship"]
         self.check("source relationship")
 
     def test_unlinked_lead(self):
-        self.add_lead()
         self.data["context"]["reporting"][0]["sources"] = ["OTHER"]
         self.check("Candidate sources mismatch")
 

@@ -2,7 +2,7 @@ import contextlib,io,json,sys,tempfile,unittest
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]/'skill/paper-sense'
 sys.path.insert(0,str(root/'scripts'))
-from workflow import process
+from stages import run
 from trace import trace
 
 class Claims(unittest.TestCase):
@@ -10,24 +10,25 @@ class Claims(unittest.TestCase):
         temp=tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.root=Path(temp.name)
-        self.x=json.loads((root.parents[1]/'tests/legacy-v080.md').read_text().split('```json')[1].split('```')[0])
-        self.d=self.root/'draft.json'
-        self.run=self.root/'test'
-        self.final=self.run/'final'
+        sample = json.loads((root.parents[1]/"tests/fixtures/sample-record.json").read_text())
+        self.x, self.copy = sample["research"], sample["copy"]
+        self.final = self.root / "final"
 
-    def apply(self,patch=None):
-        self.d.write_text(json.dumps(self.x))
+    def apply(self, patch=None):
+        for name, data in [("research", self.x), ("copy", self.copy)]:
+            (self.root / (name + ".json")).write_text(json.dumps(data))
         with contextlib.redirect_stdout(io.StringIO()):
-            process('preview',self.d,self.run)
-            p=None
+            run("assess", self.root)
+            run("review", self.root)
+            p = None
             if patch:
-                p=self.root/'changes.json'
+                p = self.root / "changes.json"
                 p.write_text(json.dumps(patch))
-            process('publish',self.d,self.run,p)
+            run("publish", self.root, p)
 
     def test_clauses(self):
         self.x['language']='zh'
-        self.x['sections']['glance']=['第一组增加；{C1}另一组减少。{C2}']
+        self.copy['sections']['glance']=['第一组增加；{C1}另一组减少。{C2}']
         self.apply()
         result=trace(self.final,'另一组')
         self.assertEqual(result['locations'][0]['links'],{'C2':['E2']})
@@ -57,6 +58,6 @@ class Claims(unittest.TestCase):
             self.apply()
 
     def test_missing(self):
-        self.x['sections']['glance']=['One。Two。{C1}']
+        self.copy['sections']['glance']=['One。Two。{C1}']
         with self.assertRaises(ValueError):
             self.apply()
