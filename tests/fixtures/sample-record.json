@@ -1,0 +1,149 @@
+{
+  "research": {
+    "language": "en",
+    "paper": [
+      "original title",
+      "version",
+      "status and notices"
+    ],
+    "questions": [
+      "public",
+      "field",
+      "study"
+    ],
+    "context": [
+      "queries, services, date, team and gaps",
+      "cutoff",
+      "prior work and change",
+      "significance",
+      "reporting search and limits"
+    ],
+    "sources": {
+      "P": [
+        "title",
+        "https://example.org/paper",
+        "full-text",
+        "role",
+        "primary record"
+      ],
+      "S1": [
+        "title",
+        "https://example.org/prior",
+        "abstract",
+        "role",
+        "independent research"
+      ]
+    },
+    "evidence": {
+      "E1": [
+        "P",
+        "exact figure or passage",
+        "inspected",
+        "observation with comparator",
+        "scope"
+      ],
+      "E2": [
+        "S1",
+        "abstract",
+        "external",
+        "prior finding",
+        "scope"
+      ]
+    },
+    "claims": {
+      "C1": [
+        "claim",
+        [
+          "E1"
+        ],
+        "supported with qualifications",
+        "public reason",
+        "boundary"
+      ],
+      "C2": [
+        "prior claim",
+        [
+          "E2"
+        ],
+        "well supported",
+        "rationale",
+        "limit"
+      ]
+    },
+    "argument": [
+      [
+        "question",
+        "establish",
+        "C1",
+        "contribution"
+      ],
+      [
+        "How does this compare?",
+        "compare",
+        "C1",
+        "compare with prior evidence"
+      ]
+    ],
+    "fit": "supporting",
+    "review": "editorial rationale and condition",
+    "leads": [
+      [
+        "Public question?",
+        "direct",
+        "outside fact",
+        "bridge",
+        "payoff"
+      ]
+    ],
+    "rejected": [
+      [
+        "Question?",
+        "thematic",
+        "why omitted",
+        []
+      ]
+    ],
+    "retain": []
+  },
+  "copy": {
+    "headline": "Scope-qualified finding{C1}",
+    "profile": "[Original title](https://example.org/paper) \u00b7 authors, date, journal, DOI, version and access limits",
+    "sections": {
+      "glance": [
+        "The authors propose a limited interpretation.{C1} Background.{C2}"
+      ],
+      "picture": [
+        "Precedent.{C2} What did the study test?{C1}"
+      ],
+      "findings": [
+        "Point.{C1} Supporting observation.{C1:E1}"
+      ],
+      "matters": [
+        "Contribution.{C1,C2}"
+      ],
+      "limits": [
+        "Boundary.{C1}"
+      ],
+      "verdict": [
+        "Payoff and condition.{C1,C2}"
+      ],
+      "team": [],
+      "terms": [
+        [
+          "Term",
+          "Definition.{C2}"
+        ]
+      ],
+      "reading": [
+        "Original contribution.{C1}",
+        "Earlier work.{C2}"
+      ],
+      "note": [
+        "Access and gaps.{C1}"
+      ]
+    },
+    "lead_copy": [
+      "Outside finding.{C2} Connection.{C1}"
+    ]
+  }
+}
