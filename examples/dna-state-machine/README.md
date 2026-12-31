@@ -2,7 +2,7 @@
 
 [Original paper](https://doi.org/10.1038/s42256-023-00707-4) · [Generated brief](research-brief.md) · [Evidence record](evidence.json)
 
-The files are the unedited final pair from a Paper Sense v0.9.0 run using Hermes with DeepSeek Flash. Review the claims before reuse.
+The files are the unedited final pair from a Paper Sense run using Hermes with DeepSeek Flash. Review the claims before reuse.
 
 1. **Where did the device distinguish signal order?** Compare the headline (`D001`) with the final bold finding (`D023`) and claim `C9`. The order comparison was made outside cells. In the cell experiment the researchers set the order. See the [suggested headline revision](../../README.md#from-evidence-to-editorial-judgement).
 2. **What does 19.5% measure?** The brief reports the proportion of cells with a negative fluorescence readout. Compare it with 8.6% without the key and 3.1% untreated. Avoid calling 19.5% a relative improvement or a direct measurement of all editing events.
