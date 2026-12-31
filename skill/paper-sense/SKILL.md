@@ -2,7 +2,7 @@
 name: paper-sense
 description: Understand an empirical paper for science communication, reconstruct its scientific argument and judge whether it merits coverage. Produce a language-adaptive Research Brief, investigate its scientific context, assess claims against evidence, or trace a statement in a previous brief. Accept a PDF, DOI, preprint, article link, title or citation. Best suited to natural, medical and applied sciences.
 metadata:
-  version: "0.9.0"
+  version: "0.9.1"
 ---
 
 # Paper Sense
