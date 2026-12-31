@@ -244,13 +244,11 @@ These qualitative trials informed successive revisions. Their scope varies by ve
 ## Documentation
 
 - [Installation guide](docs/installation.md)
-- [Evaluation history](docs/evaluation.md)
 - [Release notes](CHANGELOG.md)
 - [Product specification](docs/product-specification.md) — design objectives, requirements and workflow
 - [Paper anatomy guide](skill/paper-sense/references/paper-anatomy.md) — where to look for evidence
 - [Argument reconstruction](skill/paper-sense/references/argument.md) — how findings support a conclusion
 - [Example brief](examples/dna-state-machine/research-brief.md) and [evidence record](examples/dna-state-machine/evidence.json) — original outputs for the editorial case study
-- [Test plan](docs/test-plan.md) — evaluation criteria and reproducible checks
 
 ## Feedback
 
