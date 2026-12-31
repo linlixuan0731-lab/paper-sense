@@ -46,7 +46,7 @@ Imagine giving a device the same two signals in a different order. If it respond
 
 [Read the full Research Brief](examples/dna-state-machine/research-brief.md) · [Inspect the Evidence Record](examples/dna-state-machine/evidence.json) · [Review the headline](#from-evidence-to-editorial-judgement)
 
-*Original output from Paper Sense v0.9.0 using DeepSeek Flash through Hermes. Both files are preserved as generated. Read the [editorial review](examples/dna-state-machine/README.md) before reusing claims about the clinical trial.*
+*Original output from Paper Sense using DeepSeek Flash through Hermes. Both files are preserved as generated. Read the [editorial review](examples/dna-state-machine/README.md) before reusing claims about the clinical trial.*
 
 ## Quick start
 
@@ -231,7 +231,7 @@ During development, I used six *Nature* papers to examine how the method handles
 
 What can a fossil reveal about an organ that decayed? What can the light reflected by Earth tell us about observing distant planets? Questions like these helped me test whether the brief could explain the reasoning behind a discovery to someone unfamiliar with the field.
 
-Later trials with papers on DNA nanotechnology and biomedical research examined how well scientific qualifications survived the transition from evidence to headline. The v0.9.0 two-paper comparison also tracked time and token use across research, writing and delivery.
+Later trials with papers on DNA nanotechnology and biomedical research examined how well scientific qualifications survived the transition from evidence to headline. A subsequent two-paper comparison also tracked time and token use across research, writing and delivery.
 
 | Tested during development | Coverage |
 | --- | --- |
