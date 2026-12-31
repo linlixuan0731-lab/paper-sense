@@ -284,7 +284,7 @@ def check_run(folder, current=False):
     for identifier, claim in claims.items():
         links(claim, "evidence", evidence, identifier)
         require(claim["outcome"].lower() in OUTCOMES, f"Invalid outcome for {identifier}")
-    indexed = data.get("generator") in ("paper-sense/0.8.0","paper-sense/0.9.0")
+    indexed = data.get("generator") in ("paper-sense/0.8.0","paper-sense/0.9.0","paper-sense/0.9.1")
     decisions = index(data, "decisions", "action text" if indexed else "action text reason")
     if indexed:
         verify_anchors(data,read(folder/"research-brief.md"),claims,decisions)

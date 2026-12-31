@@ -9,10 +9,26 @@ import re
 import sys
 import tempfile
 import time
-from workflow import read, update
 from claims import fields, tagged
 from build import build
 from validate import require, OUTCOMES
+
+def unique(items):
+    result={}
+    for k,v in items:
+        require(k not in result,'Duplicate key '+k)
+        result[k]=v
+    return result
+
+def read(p):
+    return json.loads(p.read_text(encoding='utf8'),object_pairs_hook=unique)
+
+def update(data,patch):
+    for key,value in patch.items():
+        if isinstance(value,dict) and isinstance(data.get(key),dict):
+            update(data[key],value)
+        else:
+            data[key]=value
 
 def fingerprint(x):
     return hashlib.sha256(json.dumps(x,sort_keys=True,ensure_ascii=False).encode()).hexdigest()

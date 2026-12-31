@@ -13,7 +13,7 @@ def render(draft):
     lang=x['language']
     labels={'en':EN,'zh':ZH}.get(lang,x.get('labels'))
     require(labels and len(labels)==19,'Missing labels')
-    d=dict(schema_version=3, language=lang, generator='paper-sense/0.9.0')
+    d=dict(schema_version=3, language=lang, generator='paper-sense/0.9.1')
     if lang not in ('en','zh'):
         d['labels']=labels
     d['paper']=dict(source='P',**obj('title version status',x['paper']))
