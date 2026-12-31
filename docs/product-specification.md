@@ -33,31 +33,16 @@ Produce one localized [Research Brief](../skill/paper-sense/assets/research-brie
 | III · Editorial Potential | 65 | 45–80 | Choose standalone coverage, a supporting role or deferral |
 | III · Further Reporting Directions | 85 | 60–140 | Investigate one strong lead, two if equally valuable, none if unsupported |
 
-The table gives English guidance. Aim for 700–850 English core words. Simple studies may take 600 and complex ones up to 900–950. A partial report can be shorter. Divide by 150 words per minute only for an estimated reading time. Use 120–180 for a sensitivity range. Count visible words excluding headings, table headings, title, publication profile and inline citation labels. The validator approximates this with whitespace-delimited words. Resources are separate, usually 190–360 words, with team background (50–80), glossary (60–120), annotated sources (60–120) and verification (20–40). The recommended reading list never caps the full source register.
+The table gives English guidance. Aim for 700–850 words of core text and 190–360 words of optional resources. Chinese targets are 1,300–1,700 core reading units and 400–700 additional units. These are editorial guides. Preserve decisive comparisons, caveats, independent context and citations when shortening a report.
 
-Read without the glossary, links or paper. Revisit overloaded paragraphs using the density check in [communication](../skill/paper-sense/references/communication.md). First cut repetition, labels and duplicate support. Retain essential data, counterevidence, inferential transitions, caveats and citations.
+## Research, composition and delivery
 
-Version 3 records add question scales, the connected argument, the coverage decision, source relationships and considered reporting leads. Earlier records remain available for historical checks with the validator’s default mode. Never fabricate missing fields to relabel an old report. On follow-up retrieve only relevant decisions, claims, evidence and sources. Recheck material changes before answering.
+1. Record the research questions, evidence, alternative explanations, editorial judgement and reporting leads in [the research file](../skill/paper-sense/references/input.md).
+2. Use the assessed claims to [compose the brief](../skill/paper-sense/references/composition.md). Read the headline, summary and bold findings in isolation. Reassess changed research before publication.
+3. Publish the reviewed pair in a fresh directory. Each substantive claim links to evidence. Sentence locations support follow-up questions. A change to the brief requires a new index.
 
-## Responsibility
+## Review and responsibility
 
-Scripts verify structure and declared links. Reviewers must judge whether sources support the words, the steps jointly answer the question and the lead genuinely earns public attention. Keep documentation, tests and examples outside the installed package.
+For follow-up questions, use the [evidence record](../skill/paper-sense/references/records.md) to locate the statement and recheck the underlying sources. A valid index cannot establish whether a conclusion follows from the evidence. The communicator makes the final decision.
 
-## Language and performance acceptance
-
-Chinese uses 1,300–1,700 core units and 400–700 optional units. Count each Han character or contiguous Latin word or number once. Exclude links and headings. Other languages require a localized label list and editorial review. Do not infer equivalent reading times across languages.
-
-Two inputs together supply claims, evidence subsets, public reasons, argument steps, candidate leads and copy. The renderer assigns decision IDs, emits a reverse lookup, inserts source links and validates the pair. Keep schema 3 compatibility. Validation failures require a targeted fix. Length advice alone should never trigger another generation cycle. On hosts without Python, use the documented manual fallback.
-
-Measure first user message to final answer, tool calls and retry counts. Record the delivery format, host, model and access. Three to five minutes is a provisional goal. A speed improvement fails editorial acceptance if it loses the decisive comparison, the strongest qualification, independent context or the reason for the coverage decision.
-
-
-## Claim-centred workflow
-
-Use references/input.md for research and references/composition.md for writing. Preserve all 27 tasks, including independent context and reporting research. Source IDs, evidence IDs and claim IDs are stable local handles chosen by the writer. The compiler assigns location IDs, calculates exact code-point offsets, builds reverse indexes and renders external citations. Mark distinct propositions separately when evidence differs. A title must be mapped before publication. Editorial recommendations and investigative questions must remain distinguishable from factual claims.
-
-The indexed extension of schema 3 uses generator paper-sense/0.9.0. Published decisions inherit reasons from linked assessments. Retained material carries its own reason. Readers expecting a reason string on every decision need the corresponding update. Legacy records remain readable. A changed report invalidates its index. A text digest detects accidental changes, without authenticating the author or verifying entailment.
-
-Within a fresh RUN, write research.json and run scripts/stages.py assess RUN. The printed view is a projection, with no additional persistent judgement fields. Research includes the editorial fit and independently verified lead questions. Write only the headline, profile, tagged sections and lead paragraphs in copy.json. Use scripts/stages.py review RUN. Compare the isolated reading with the scientific boundaries and check full prose in context. Consolidate copy changes into one optional JSON patch. Use scripts/stages.py publish RUN with optional --patch RUN/changes.json. A patch can update only copy, recursively merging dictionaries and replacing whole lists. Changes to the research invalidate the assessment. Review a changed base copy again. The writer is responsible for the semantic fidelity of any final patch. Published pairs under RUN/final cannot be replaced by this workflow. Open another run for corrections. Read back one span with scripts/trace.py RUN/final "phrase". The selected links and all relevant claim evidence are returned separately. Verify the disputed passage before answering.
-
-Ideal English core 700–850 words, acceptable 600–950. Ideal Chinese core 1,300–1,700 units, acceptable 1,100–1,900. Allow one combined edit for excess length. Never remove necessary comparisons or weaken a qualification to hit a count. Reopen only for a substantive problem. Model reasoning and host tool behaviour are not enforced by these scripts.
+For the offline checks, run `python3 -B -m unittest discover -s tests` from the repository root. The tests check publication, localisation, evidence links and review safeguards. Assess narrative quality and scientific accuracy separately.
